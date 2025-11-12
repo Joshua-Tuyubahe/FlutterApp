@@ -1,0 +1,39 @@
+name: flutter_crud
+description: "A new Flutter project."
+# The following line prevents the package from being accidentally published to
+# pub.dev using `flutter pub publish`. This is preferred for private packages.
+publish_to: 'none' # Remove this line if you wish to publish to pub.dev
+
+# ... (versioning section)
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.9.2
+
+# ... (comments about dependencies)
+dependencies:
+  flutter:
+    sdk: flutter
+  http: ^1.1.0 # <--- FIX: Moved this line out two spaces
+
+  # The following adds the Cupertino Icons font to your application.
+  # Use with the CupertinoIcons class for iOS style icons.
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  # ... (comments about flutter_lints)
+  flutter_lints: ^5.0.0
+
+# ... (comments about the generic Dart part)
+# The following section is specific to Flutter packages.
+flutter:
+
+  # The following line ensures that the Material Icons font is
+  # included with your application, so that you can use the icons in
+  # the material Icons class.
+  uses-material-design: true
+
+  # ... (assets and fonts sections are fine as comments)
